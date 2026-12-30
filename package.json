@@ -76,7 +76,7 @@
     "lives-p6:evaluation:test": "node scripts/first-glow-lives-p6-evaluation.test.mjs"
   },
   "overrides": {
-    "@grpc/grpc-js": "1.14.5"
+    "@grpc/grpc-js": "1.14.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
